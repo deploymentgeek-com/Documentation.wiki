@@ -54,6 +54,15 @@ Start-Process MSIEXEC.EXE -Wait -ArgumentList "/x C:\Path\To\Program\Uninstaller
 # Management Techniques
 Here I have outlined the steps necessary for management at each level during application package creation, deployment, and upgrade (migration).
 
+### Source Content Path Best Practices
+When sharing out application content in a shared path (UNC), it is best practice to follow a structure that will be easily manageable with future sprawl in mind.  The following folder structure will prove to satisfy most environments well:
+
+> :boom: Use `Share Name` > `Applications` > `Product Name` > `Architecture` > `Full Version Number`
+> and for Vendors with multiple products in your environment, consider 
+> `Share Name` > `Applications` > `Vendor Name` > `Product Name` > `Architecture` > `Full Version Number`
+
+![image](https://github.com/deploymentgeek-com/Documentation/blob/main/images/MEMCM-Content-Source-Folders-001.png)
+
 ### Application Creation
 
 Review the following documentation on detailed notes on all the options that are available to you in the application creation process.
@@ -120,7 +129,7 @@ Type in the name and click `Next`
 
 ![image](https://github.com/deploymentgeek-com/Documentation/blob/main/images/DeploymentType-Settings-002.png)
 
-The Content section is where the source content location will be specified.  Please consider this path carefully, as the entire folder will be synchronized as the package source for this application.  In scenarios where there are multiple versions and/or architectures for an application, make sure to create a folder structure to accommodate the different content sources for each.  See more information about the content source folder structure here.
+The Content section is where the source content location will be specified.  Please consider this path carefully, as the entire folder will be synchronized as the package source for this application.  In scenarios where there are multiple versions and/or architectures for an application, make sure to create a folder structure to accommodate the different content sources for each.  See more information about the content source folder structure in [Source Content Path Best Practices](#source-content-path-best-practices).  
 
 >:small_blue_diamond: Specify the Content location.  This must be a UNC path to a folder share.  
 >:small_blue_diamond: Specify the Installation program.  When you click browse, the UNC path selected as the content source location will be opened for browsing.  In order to see all file types, make sure to change the dropdown filter from `*.exe` to `*.*`.  Select the installation script (the PowerShell script created in the package previously).  
@@ -276,11 +285,6 @@ To finish click `Close`
 
 ![image](https://github.com/deploymentgeek-com/Documentation/blob/main/images/DistributeContent-007.png)
 
-
-
-
-
-
 ### Deployment
 The next action to take for applications is to deploy them to endpoints. There are two types of deployments: **`Available`** and **`Required`**.  An available deployment is basically just the act of making an application available in the Software Center as installable for a device or user (via Collections) by policy, whereas a required deployment is enforcing an installation at a specified deadline by policy.
 
@@ -397,13 +401,13 @@ I like to add the version number to the new application temporarily until this n
 ![image](https://github.com/deploymentgeek-com/Documentation/blob/main/images/Application-Metadata-Modification-003.png)
 
 
->:small_blue_diamond: Modify the Content Source Location  
+>:small_blue_diamond: Modify the Source Content Location  
 
-Modify the content location in the Deployment Type properties.  Select the Deployment Type, and click `Edit`
+Modify the source content location in the Deployment Type properties.  Select the Deployment Type, and click `Edit`
 
 On the `Content` tab, change the path to the UNC location of the new application.
 
-> :boom: Remember to adhere to the best practices ##here## concerning source content path management.
+> :boom: Remember to adhere to the best practices concerning source content path management. See [Source Content Path Best Practices](#source-content-path-best-practices).  
 
 ![image](https://github.com/deploymentgeek-com/Documentation/blob/main/images/Application-Metadata-Modification-004.png)
 
