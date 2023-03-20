@@ -1,5 +1,3 @@
-# In-Place OSD Refresh
-
 ## Description
 This documentation describes the method for creating a pair of Task Sequences in SCCM which perform the following:
 - A Pre-Cache TS which caches all package content to the client prior to the OSD TS Deployment
