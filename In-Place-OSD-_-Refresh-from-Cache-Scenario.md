@@ -27,6 +27,8 @@ Deploy this task sequence as a required deployment to your target collection, wi
 
 ![image](https://user-images.githubusercontent.com/18225219/228030121-851e2f18-e46f-449a-8373-c609d3e13159.png)
 
+It is important to note that in the event that this TS is not deployed, and the target devices are not pre-cached, they will download their content from the DP during the OSD TS (rather than erroring out).  It is possible to change that behavior if necessary.
+
 
 ## OSD TS
 This task sequence is your ordinary OSD TS with a few modifications to manage the cache swapping throughout the various stages of deployment.
