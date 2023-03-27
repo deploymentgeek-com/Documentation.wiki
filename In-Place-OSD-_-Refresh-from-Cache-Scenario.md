@@ -22,6 +22,11 @@ Make sure to include all packages needed for the OSD TS, including:
 
 Set the Custom Path location to your desired secondary cache location on your non-OS volume (shown above).
 
+### Pre-Cache TS Deployment
+Deploy this task sequence as a required deployment to your target collection, with the following settings:
+![image](https://user-images.githubusercontent.com/18225219/228030121-851e2f18-e46f-449a-8373-c609d3e13159.png)
+
+
 ## OSD TS
 This task sequence is your ordinary OSD TS with a few modifications to manage the cache swapping throughout the various stages of deployment.
 
