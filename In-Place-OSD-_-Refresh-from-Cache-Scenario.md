@@ -24,6 +24,7 @@ Set the Custom Path location to your desired secondary cache location on your no
 
 ### Pre-Cache TS Deployment
 Deploy this task sequence as a required deployment to your target collection, with the following settings:
+
 ![image](https://user-images.githubusercontent.com/18225219/228030121-851e2f18-e46f-449a-8373-c609d3e13159.png)
 
 
