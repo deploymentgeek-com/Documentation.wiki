@@ -1,16 +1,19 @@
+# In-Place OSD Refresh
+
 ## Description
 This documentation describes the method for creating a pair of Task Sequences in SCCM which perform the following:
 - A Pre-Cache TS which caches all package content to the client prior to the OSD TS Deployment
   - This includes classic packages, driver packages, OS images, and Boot images
-- Stores the package content in the CCMCache along with a secondary location on volume D:
+- Stores the package content in the CCMCache on volume D:
+- The CCMCache should already be on volume D:
 - The OSD TS runs without needing content from a DP from start to finish
 - No physical disk partitioning is done in order to preserve secondary partition(s)
-- The CCMCache is preserved at the end of the TS (along with the secondary location)
+- The CCMCache is preserved at the end of the TS
 
 ## Pre-Cache TS
 This task sequence is configured to simply download the content prior to the OSD TS running.  This allows the client to be staged well in advance, as well as accounting for any content changes as they are made.
 
-![image](https://user-images.githubusercontent.com/18225219/226372126-cc8b6765-6c0a-42ba-987e-5ec3c9e637b8.png)
+![image](https://user-images.githubusercontent.com/18225219/236882381-659480f4-0a7d-4e72-bb9c-0dcfa9f37b8e.png)
 
 Make sure to include all packages needed for the OSD TS, including:
 - OS Image
@@ -20,8 +23,6 @@ Make sure to include all packages needed for the OSD TS, including:
 - SCCM Client Package
 - Unattend Scripts (if needed)
 
-Set the Custom Path location to your desired secondary cache location on your non-OS volume (shown above).
-
 ### Pre-Cache TS Deployment
 Deploy this task sequence as a required deployment to your target collection, with the following settings:
 
@@ -29,6 +30,14 @@ Deploy this task sequence as a required deployment to your target collection, wi
 
 It is important to note that in the event that this TS is not deployed, and the target devices are not pre-cached, they will download their content from the DP during the OSD TS (rather than erroring out).  It is possible to change that behavior if necessary.
 
+## Collection Variable
+Set the following collection variable to the Collection that this deployment will be advertised to.  
+
+- `SMSTSLocalDataDrive` = `D:`
+
+![image](https://user-images.githubusercontent.com/18225219/236880639-20566c1e-a4d5-4089-ba4f-312a9c7217f0.png)
+
+This ensures the task sequence storage location is on the D: volume from start to finish.
 
 ## OSD TS
 This task sequence is your ordinary OSD TS with a few modifications to manage the cache swapping throughout the various stages of deployment.
@@ -37,7 +46,6 @@ This task sequence is your ordinary OSD TS with a few modifications to manage th
 
 Set some initial variables:
 - `OSDWipeDestinationPartition` = `True`
-- `SMSTSLocalDataDrive` = `D:`
 - `SMSTSPersistContent` = `True`
 - `SMSTSPreserveContent` = `True`
 
