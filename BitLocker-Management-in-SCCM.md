@@ -22,3 +22,11 @@ https://learn.microsoft.com/en-us/windows/security/information-protection/bitloc
 ## Clearing TPM via Powershell
 https://learn.microsoft.com/en-us/powershell/module/trustedplatformmodule/clear-tpm
 
+```Powershell
+# Get OwnerAuth
+$OwnerAuth = (Get-TPM | Select-Object -ExpandProperty OwnerAuth)
+Clear-Tpm -OwnerAuthorization $OwnerAuth
+
+
+
+```
