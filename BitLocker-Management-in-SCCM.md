@@ -24,8 +24,7 @@ https://learn.microsoft.com/en-us/powershell/module/trustedplatformmodule/clear-
 
 ```Powershell
 # Clear TPM
-$OwnerAuth = (Get-TPM | Select-Object -ExpandProperty OwnerAuth)
-Clear-Tpm -OwnerAuthorization $OwnerAuth
+Clear-Tpm
 ```
 
 ## Key Retrieval
