@@ -1,3 +1,18 @@
 ## Group Policy Settings
 https://learn.microsoft.com/en-us/microsoft-desktop-optimization-pack/mbam-v25/hiding-the-default-bitlocker-drive-encryption-item-in-control-panel-mbam-25
 
+## Hiding Shell Options
+```Registry
+[-HKEY_CLASSES_ROOT\Drive\shell\change-passphrase]
+[-HKEY_CLASSES_ROOT\Drive\shell\change-pin]
+[-HKEY_CLASSES_ROOT\Drive\shell\decrypt-bde]
+[-HKEY_CLASSES_ROOT\Drive\shell\encrypt-bde]
+[-HKEY_CLASSES_ROOT\Drive\shell\encrypt-bde-elev]
+[-HKEY_CLASSES_ROOT\Drive\shell\manage-bde]
+[-HKEY_CLASSES_ROOT\Drive\shell\manage-bde-elev]
+[-HKEY_CLASSES_ROOT\Drive\shell\mbam-manage]
+[-HKEY_CLASSES_ROOT\Drive\shell\resume-bde]
+[-HKEY_CLASSES_ROOT\Drive\shell\resume-bde-elev]
+[-HKEY_CLASSES_ROOT\Drive\shell\unlock-bde]
+```
+
