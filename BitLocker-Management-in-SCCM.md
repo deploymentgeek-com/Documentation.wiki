@@ -28,4 +28,8 @@ $OwnerAuth = (Get-TPM | Select-Object -ExpandProperty OwnerAuth)
 Clear-Tpm -OwnerAuthorization $OwnerAuth
 ```
 
+## Key Retrieval
+The following websites will offer both helpdesk and user-based key retrieval mechanisms via web portals.  This is a re-use of the original MBAM tooling, but continues on in SCCM as a native user portal solution:
+
+https://learn.microsoft.com/en-us/mem/configmgr/protect/deploy-use/bitlocker/setup-websites
 
