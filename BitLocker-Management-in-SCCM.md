@@ -16,3 +16,6 @@ https://learn.microsoft.com/en-us/microsoft-desktop-optimization-pack/mbam-v25/h
 [-HKEY_CLASSES_ROOT\Drive\shell\unlock-bde]
 ```
 
+## Client Management Tools
+https://learn.microsoft.com/en-us/windows/security/information-protection/bitlocker/bitlocker-use-bitlocker-drive-encryption-tools-to-manage-bitlocker
+
