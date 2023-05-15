@@ -19,3 +19,6 @@ https://learn.microsoft.com/en-us/microsoft-desktop-optimization-pack/mbam-v25/h
 ## Client Management Tools
 https://learn.microsoft.com/en-us/windows/security/information-protection/bitlocker/bitlocker-use-bitlocker-drive-encryption-tools-to-manage-bitlocker
 
+## Clearing TPM
+https://learn.microsoft.com/en-us/windows/security/information-protection/tpm/initialize-and-configure-ownership-of-the-tpm
+
