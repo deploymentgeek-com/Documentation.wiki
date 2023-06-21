@@ -40,3 +40,7 @@ https://github.com/deploymentgeek-com/Documentation/blob/main/files/Infrastructu
 Task Sequence Link:
 https://github.com/deploymentgeek-com/Documentation/blob/main/files/Task%20Sequences/Remove-Computer-from-Collection.zip
 
+![image](https://github.com/deploymentgeek-com/Documentation/assets/18225219/2188fc5e-b155-4b0e-8e77-fa5aca5301b5)
+
+![image](https://github.com/deploymentgeek-com/Documentation/assets/18225219/2e39a212-a3be-45f3-b723-8012d18a0fc3)
+
