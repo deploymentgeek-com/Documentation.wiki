@@ -16,6 +16,12 @@ https://github.com/deploymentgeek-com/Documentation/blob/main/files/Infrastructu
 Task Sequence Link:
 https://github.com/deploymentgeek-com/Documentation/blob/main/files/Task%20Sequences/Add-Computer-to-Collection.zip
 
+![image](https://github.com/deploymentgeek-com/Documentation/assets/18225219/901d5cdc-6724-4c80-b756-51f0944c30ef)
+
+![image](https://github.com/deploymentgeek-com/Documentation/assets/18225219/cefad5a8-940a-4c1b-8b96-64b78f249167)
+
+
+
 ## Remove Computer from Collection via TS
 
 The following task sequence runs one Powershell script with two parameters and two variables in order to remove the computer from the desired collection.
