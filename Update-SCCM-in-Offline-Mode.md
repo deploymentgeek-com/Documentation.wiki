@@ -1,27 +1,23 @@
-## A
+## Use the Service Connection Tool
 
-Here the process:
+https://learn.microsoft.com/en-us/mem/configmgr/core/servers/manage/use-the-service-connection-tool
 
-1. On your SCCM Server
 
-ServiceConnectionTool.exe -prepare -usagedatadest .\Data\DataUsageData.cab
+1. Run this on the Site Server:
+`ServiceConnectionTool.exe -prepare -usagedatadest .\Data\DataUsageData.cab`
 
-2. On your Internet Computer
+2. Run this on an internet-enabled computer:
+`serviceconnectiontool.exe -connect -downloadsiteversion -usagedatasrc .\Data -updatepackdest .\Packages`
 
-serviceconnectiontool.exe -connect -downloadsiteversion -usagedatasrc .\Data -updatepackdest .\Packages
+3. Run this on the Site Server:
+`serviceconnectiontool.exe -import -updatepacksrc .\Packages`
 
-/!\ Be sure you are using the downloadsiteversion argument
+> After a few minutes, the updates will appear in the SCCM console in "Ready to Download" Status
 
-3. On your SCCM Server
+4. Restart the SCCM component named "SMS_DMP_DOWNLOADER"
 
-serviceconnectiontool.exe -import -updatepacksrc .\Packages
+> Be patient few minutes and the status will change to "Downloading"
 
-After a few minutes, the updates will appear in the SCCM console in "Ready to Download" Status
+Follow the activities in the log file named "dmpdownloader.log"
 
-4. Restart the SCCM service named "SMS_DMP_DOWNLOADER"
-
-Be patient few minutes and the status will change to "Downloading"
-
-You can follow the activities in the logfile named "dmpdownloader.log"
-
-5. When the status is changed to "Ready to install" --> It's ready to install ;-)
+5. When the status is changed to "Ready to install" you are all set
