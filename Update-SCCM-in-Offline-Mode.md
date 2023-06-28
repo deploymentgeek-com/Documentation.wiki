@@ -4,12 +4,15 @@ https://learn.microsoft.com/en-us/mem/configmgr/core/servers/manage/use-the-serv
 
 
 1. Run this on the Site Server:
+
 `ServiceConnectionTool.exe -prepare -usagedatadest .\Data\DataUsageData.cab`
 
 2. Run this on an internet-enabled computer:
+
 `serviceconnectiontool.exe -connect -downloadsiteversion -usagedatasrc .\Data -updatepackdest .\Packages`
 
 3. Run this on the Site Server:
+
 `serviceconnectiontool.exe -import -updatepacksrc .\Packages`
 
 > After a few minutes, the updates will appear in the SCCM console in "Ready to Download" Status
