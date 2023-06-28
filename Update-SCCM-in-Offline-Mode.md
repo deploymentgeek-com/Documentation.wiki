@@ -11,16 +11,20 @@ https://learn.microsoft.com/en-us/troubleshoot/mem/configmgr/setup-migrate-backu
 1. Run this on the Site Server:
 
 ```Powershell
-ServiceConnectionTool.exe -Prepare -Usagedatadest .\Data\DataUsage.cab
+ServiceConnectionTool.exe -Prepare -UsageDataDest .\Data\DataUsage.cab
 ```
 
 2. Run this on an internet-enabled computer:
 
-`serviceconnectiontool.exe -connect -downloadsiteversion -usagedatasrc .\Data -updatepackdest .\Packages`
+```Powershell
+ServiceConnectionTool.exe -Connect -DownloadSiteVersion -UsageDataSrc .\Data -UpdatePackDest .\Packages
+```
 
 3. Run this on the Site Server:
 
-`serviceconnectiontool.exe -import -updatepacksrc .\Packages`
+```Powershell
+serviceconnectiontool.exe -import -updatepacksrc .\Packages
+```
 
 > After a few minutes, the updates will appear in the SCCM console in "Ready to Download" Status
 
