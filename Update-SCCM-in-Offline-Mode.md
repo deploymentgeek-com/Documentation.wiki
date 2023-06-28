@@ -6,6 +6,7 @@ https://techcommunity.microsoft.com/t5/core-infrastructure-and-security/updating
 
 https://learn.microsoft.com/en-us/troubleshoot/mem/configmgr/setup-migrate-backup-recovery/understand-troubleshoot-updates-servicing
 
+https://learn.microsoft.com/en-us/mem/configmgr/core/servers/manage/update-reset-too
 
 
 1. Run this on the Site Server:
