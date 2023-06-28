@@ -10,7 +10,9 @@ https://learn.microsoft.com/en-us/troubleshoot/mem/configmgr/setup-migrate-backu
 
 1. Run this on the Site Server:
 
-```Powershell ServiceConnectionTool.exe -Prepare -Usagedatadest .\Data\DataUsage.cab`
+```Powershell
+ServiceConnectionTool.exe -Prepare -Usagedatadest .\Data\DataUsage.cab
+```
 
 2. Run this on an internet-enabled computer:
 
