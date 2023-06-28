@@ -18,7 +18,7 @@ ServiceConnectionTool.exe -Prepare -UsageDataDest .\Data\DataUsage.cab
 2. Run this on an internet-enabled computer:
 
 ```Powershell
-ServiceConnectionTool.exe -Connect -DownloadSiteVersion -UsageDataSrc .\Data -UpdatePackDest .\Packages
+ServiceConnectionTool.exe -Connect -UsageDataSrc .\Data -UpdatePackDest .\Packages
 ```
 
 3. Run this on the Site Server:
