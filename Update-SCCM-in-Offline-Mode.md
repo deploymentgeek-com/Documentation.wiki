@@ -2,6 +2,7 @@
 
 https://learn.microsoft.com/en-us/mem/configmgr/core/servers/manage/use-the-service-connection-tool
 
+https://techcommunity.microsoft.com/t5/core-infrastructure-and-security/updating-configuration-manager-in-offline-mode-with-the-service/ba-p/1410282
 
 1. Run this on the Site Server:
 
