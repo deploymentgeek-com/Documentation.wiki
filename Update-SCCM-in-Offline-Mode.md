@@ -4,6 +4,10 @@ https://learn.microsoft.com/en-us/mem/configmgr/core/servers/manage/use-the-serv
 
 https://techcommunity.microsoft.com/t5/core-infrastructure-and-security/updating-configuration-manager-in-offline-mode-with-the-service/ba-p/1410282
 
+https://learn.microsoft.com/en-us/troubleshoot/mem/configmgr/setup-migrate-backup-recovery/understand-troubleshoot-updates-servicing
+
+
+
 1. Run this on the Site Server:
 
 `ServiceConnectionTool.exe -prepare -usagedatadest .\Data\DataUsageData.cab`
