@@ -10,7 +10,7 @@ https://learn.microsoft.com/en-us/troubleshoot/mem/configmgr/setup-migrate-backu
 
 1. Run this on the Site Server:
 
-`ServiceConnectionTool.exe -prepare -usagedatadest .\Data\DataUsageData.cab`
+`ServiceConnectionTool.exe -prepare -usagedatadest .\Data\DataUsage.cab`
 
 2. Run this on an internet-enabled computer:
 
