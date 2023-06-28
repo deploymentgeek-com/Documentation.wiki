@@ -23,7 +23,7 @@ ServiceConnectionTool.exe -Connect -DownloadSiteVersion -UsageDataSrc .\Data -Up
 3. Run this on the Site Server:
 
 ```Powershell
-serviceconnectiontool.exe -import -updatepacksrc .\Packages
+ServiceConnectionTool.exe -Import -UpdatePackSrc .\Packages
 ```
 
 > After a few minutes, the updates will appear in the SCCM console in "Ready to Download" Status
