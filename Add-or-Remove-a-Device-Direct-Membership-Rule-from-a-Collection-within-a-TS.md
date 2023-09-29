@@ -34,12 +34,13 @@ Powershell Parameters
 - `SMSProvider` : The site server with SMS Provider role
 - `CollectionName` : The desired target Collection Name
 
-Powershell Script Link:
-https://github.com/deploymentgeek-com/Documentation/blob/main/files/Infrastructure/Remove-ComputerFromCollection.ps1
+Powershell Script Links:
 
-Task Sequence Links:
 https://github.com/deploymentgeek-com/Documentation/blob/main/files/Infrastructure/Remove-DeviceFromCollection-CMAS.ps1
 https://github.com/deploymentgeek-com/Documentation/blob/main/files/Infrastructure/Remove-DeviceFromCollectionStartsWith-CMAS.ps1
+
+Task Sequence Links:
+
 
 ![image](https://github.com/deploymentgeek-com/Documentation/assets/18225219/2188fc5e-b155-4b0e-8e77-fa5aca5301b5)
 
