@@ -11,7 +11,7 @@ Powershell Parameters
 - `CollectionName` : The desired target Collection Name
 
 Powershell Script Link:
-https://github.com/deploymentgeek-com/Documentation/blob/main/files/Infrastructure/Add-ComputerToCollection.ps1
+https://github.com/deploymentgeek-com/Documentation/blob/main/files/Infrastructure/Add-DeviceToCollection-CMAS.ps1
 
 Task Sequence Link:
 https://github.com/deploymentgeek-com/Documentation/blob/main/files/Task%20Sequences/Add-Computer-to-Collection.zip
@@ -37,8 +37,9 @@ Powershell Parameters
 Powershell Script Link:
 https://github.com/deploymentgeek-com/Documentation/blob/main/files/Infrastructure/Remove-ComputerFromCollection.ps1
 
-Task Sequence Link:
-https://github.com/deploymentgeek-com/Documentation/blob/main/files/Task%20Sequences/Remove-Computer-from-Collection.zip
+Task Sequence Links:
+https://github.com/deploymentgeek-com/Documentation/blob/main/files/Infrastructure/Remove-DeviceFromCollection-CMAS.ps1
+https://github.com/deploymentgeek-com/Documentation/blob/main/files/Infrastructure/Remove-DeviceFromCollectionStartsWith-CMAS.ps1
 
 ![image](https://github.com/deploymentgeek-com/Documentation/assets/18225219/2188fc5e-b155-4b0e-8e77-fa5aca5301b5)
 
