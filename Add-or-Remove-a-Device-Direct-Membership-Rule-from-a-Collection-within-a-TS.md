@@ -11,7 +11,7 @@ Powershell Parameters
 - `CollectionName` : The desired target Collection Name
 
 Powershell Script Link:
-- https://github.com/deploymentgeek-com/Documentation/blob/main/files/Infrastructure/Add-DeviceToCollection-CMAS.ps1
+- [Add-DeviceToCollection-CMAS.ps1](https://github.com/deploymentgeek-com/Documentation/blob/main/files/Infrastructure/Add-DeviceToCollection-CMAS.ps1)
 
 Task Sequence Link:
 - https://github.com/deploymentgeek-com/Documentation/blob/main/files/Task%20Sequences/Add%20Device%20to%20Collection%20(AdminService).zip
