@@ -14,7 +14,7 @@ Powershell Script Link:
 - [Add-DeviceToCollection-CMAS.ps1](https://github.com/deploymentgeek-com/Documentation/blob/main/files/Infrastructure/Add-DeviceToCollection-CMAS.ps1)
 
 Task Sequence Link:
-- https://github.com/deploymentgeek-com/Documentation/blob/main/files/Task%20Sequences/Add%20Device%20to%20Collection%20(AdminService).zip
+- [Add Device to Collection (AdminService).zip](https://github.com/deploymentgeek-com/Documentation/blob/main/files/Task%20Sequences/Add%20Device%20to%20Collection%20(AdminService).zip)
 
 ![image](https://github.com/deploymentgeek-com/Documentation/assets/18225219/901d5cdc-6724-4c80-b756-51f0944c30ef)
 
@@ -36,12 +36,12 @@ Powershell Parameters
 
 Powershell Script Links:
 
-- https://github.com/deploymentgeek-com/Documentation/blob/main/files/Infrastructure/Remove-DeviceFromCollection-CMAS.ps1
-- https://github.com/deploymentgeek-com/Documentation/blob/main/files/Infrastructure/Remove-DeviceFromCollectionStartsWith-CMAS.ps1
+- [Remove-DeviceFromCollection-CMAS.ps1](https://github.com/deploymentgeek-com/Documentation/blob/main/files/Infrastructure/Remove-DeviceFromCollection-CMAS.ps1)
+- [Remove-DeviceFromCollectionStartsWith-CMAS.ps1](https://github.com/deploymentgeek-com/Documentation/blob/main/files/Infrastructure/Remove-DeviceFromCollectionStartsWith-CMAS.ps1)
 
 Task Sequence Links:
-- https://github.com/deploymentgeek-com/Documentation/blob/main/files/Task%20Sequences/Remove%20Device%20from%20Collection%20(AdminService).zip
-- https://github.com/deploymentgeek-com/Documentation/blob/main/files/Task%20Sequences/Remove%20Device%20from%20Collection%20StartsWith%20(AdminService).zip
+- [Remove Device from Collection (AdminService).zip](https://github.com/deploymentgeek-com/Documentation/blob/main/files/Task%20Sequences/Remove%20Device%20from%20Collection%20(AdminService).zip)
+- [Remove Device from Collection StartsWith (AdminService).zip](https://github.com/deploymentgeek-com/Documentation/blob/main/files/Task%20Sequences/Remove%20Device%20from%20Collection%20StartsWith%20(AdminService).zip)
 
 
 ![image](https://github.com/deploymentgeek-com/Documentation/assets/18225219/2188fc5e-b155-4b0e-8e77-fa5aca5301b5)
