@@ -98,3 +98,5 @@ All of the WSUS servers (SUPs) that are to share SUSDBs should be running the fo
    - Run WSUS Post-Install:
 > ```.\Wsusutil.exe postinstall SQL_INSTANCE_NAME="<SQLSERVERNAME\INSTANCENAME>" CONTENT_DIR="<YOURNEWUNCPATH>"```
    - Verify your local WSUS settings as you did with the Primary SUP
+   - Modify your WSUSPool settings as you did with the Primary SUP
+
