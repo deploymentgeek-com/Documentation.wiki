@@ -64,6 +64,7 @@ All of the WSUS servers (SUPs) that are to share SUSDBs should be running the fo
             - SQLDatabaseName: This is always "SUSDB". It is not supported to rename the database
             - SQLServerName: This is the ServerName (and \Instance, if applicable)
             - UsingSSL: Set to 0 for false and 1 for true
+    > ⚠️ Note that the registry will not show the WSUSContent subfolder
     - SUSDB:
     ```SQL
     USE [SUSDB];
@@ -74,9 +75,11 @@ All of the WSUS servers (SUPs) that are to share SUSDBs should be running the fo
     ;
     ```
 - [ ] Increase the WsusPool Queue Length to 2000.
-
 - [ ] Increase the WsusPool Private Memory limit by four times, or set it to 0 (unlimited).
-> ⚠️ Note that the registry will not show the WSUSContent subfolder
+- [ ] Set the WsusPool Idle Time-out to 0 (down from the default of 20)
+- [ ] Set the WsusPool Ping Enabled to False (from default of True)
+- [ ] Set the WsusPool Regular Time Interval to 0 (to prevent a recycle, and modified from the default of 1740)
+
 
 ## Prepare Secondary SUP
 
