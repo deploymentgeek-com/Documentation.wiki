@@ -10,22 +10,16 @@ All of the WSUS servers (SUPs) that are to share SUSDBs should be running the fo
 4. The same Windows updates installed
 
 ## Documentation
-NLB/Shared SUSDB Documentation
-https://learn.microsoft.com/en-us/archive/blogs/wsus/configuring-wsus-6-x-for-network-load-balancing-nlb
 
-MSDocs - Use a shared WSUS database for software update points
-https://learn.microsoft.com/en-us/mem/configmgr/sum/plan-design/software-updates-best-practices#bkmk_shared-susdb
+[MSDocs - NLB/Shared SUSDB Documentation](https://learn.microsoft.com/en-us/archive/blogs/wsus/configuring-wsus-6-x-for-network-load-balancing-nlb)
 
-MSDocs - Create a Shared File Location for WSUS
-https://learn.microsoft.com/en-us/previous-versions/windows/it-pro/windows-server-2008-R2-and-2008/dd939896(v=ws.10)?redirectedfrom=MSDN#create-a-shared-file-location
+[MSDocs - Use a shared WSUS database for software update points](https://learn.microsoft.com/en-us/mem/configmgr/sum/plan-design/software-updates-best-practices#bkmk_shared-susdb)
 
-MSDocs - WSUS configurations
-https://learn.microsoft.com/en-us/mem/configmgr/core/plan-design/configs/recommended-hardware?redirectedfrom=MSDN#bkmk_note2
+[MSDocs - Create a Shared File Location for WSUS](https://learn.microsoft.com/en-us/previous-versions/windows/it-pro/windows-server-2008-R2-and-2008/dd939896(v=ws.10)?redirectedfrom=MSDN#create-a-shared-file-location)
 
-DevBlogs - Installing WSUS on Windows Server 2012
-https://devblogs.microsoft.com/scripting/installing-wsus-on-windows-server-2012/
+[MSDocs - WSUS configurations](https://learn.microsoft.com/en-us/mem/configmgr/core/plan-design/configs/recommended-hardware?redirectedfrom=MSDN#bkmk_note2)
 
-
+[DevBlogs - Installing WSUS on Windows Server 2012](https://devblogs.microsoft.com/scripting/installing-wsus-on-windows-server-2012/)
 
 ## Prepare Primary SUP
 
@@ -73,25 +67,25 @@ https://devblogs.microsoft.com/scripting/installing-wsus-on-windows-server-2012/
 	[tbConfigurationB]
     ;
     ```
-- Increase the WsusPool Queue Length to 2000.
+- [ ] Increase the WsusPool Queue Length to 2000.
 
-- Increase the WsusPool Private Memory limit by four times, or set it to 0 (unlimited).
+- [ ] Increase the WsusPool Private Memory limit by four times, or set it to 0 (unlimited).
 > ⚠️ Note that the registry will not show the WSUSContent subfolder
 
 ## Prepare Secondary SUP
 
-- Remove SUP from all Boundary Groups
-- Remove SUP role from server, reboot
-- Uninstall WSUS
+- [ ] Remove SUP from all Boundary Groups
+- [ ] Remove SUP role from server, reboot
+- [ ] Uninstall WSUS
     - Open a PowerShell session as Administrator and uninstall WSUS completely with the following command:
 > ```Remove-WindowsFeature -Name UpdateServices,UpdateServices-DB,UpdateServices-RSAT,UpdateServices-API,UpdateServices-UI -IncludeManagementTools```
     - Delete the registry key HKLM\SOFTWARE\Microsoft\Update Services
     - Delete the WSUS file from %appdata%\Microsoft\MMC
     - Delete the Folder %ProgramFiles%\Update Services along with all of its subfolders and files.
     - Reboot
-- Install WSUS
+- [ ] Install WSUS
     - Open a PowerShell session as Administrator and uninstall WSUS completely with the following command:
 > ```Install-WindowsFeature -Name UpdateServices-Services,UpdateServices-DB -IncludeManagementTools```
-   - Then run this command:
+   - Run WSUS Post-Install:
 > ```.\Wsusutil.exe postinstall SQL_INSTANCE_NAME="<SQLSERVERNAME\INSTANCENAME>" CONTENT_DIR="<YOURNEWUNCPATH>"```
    - Verify your local WSUS settings as you did with the Primary SUP
