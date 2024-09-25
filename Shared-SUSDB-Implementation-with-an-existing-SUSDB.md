@@ -29,20 +29,25 @@ https://devblogs.microsoft.com/scripting/installing-wsus-on-windows-server-2012/
 
 ## Prepare Primary SUP
 
-- Create WSUS Shared ContentPath
+- [ ]  Create WSUS Shared ContentPath
     - Give all SUP/WSUS servers Create permission on this share
-    ```⚠️ Can be same location with existing data if desired```
+    > ⚠️ Can be same location with existing data if desired
 
 
-- [ ] Run WSUSUtil to change to the UNC ContentPath:
+- [ ] Run WSUSUtil to change to the UNC ContentPath
     - Copy to new UNC path: 
-```.\wsusutil.exe  movecontent <YOURNEWUNCPATH> <LOGFILE>```
-⚠️ Just the UNC of the share, do not include the Content subdirectory here
+    ```Powershell
+    .\wsusutil.exe  movecontent <YOURNEWUNCPATH> <LOGFILE>
+    ```
 
-    - or in the event your share is the current content location with existing data: 
-```.\wsusutil.exe  movecontent <YOURNEWUNCPATH> <LOGFILE> -skipcopy```
+    > ⚠️ Just the UNC of the share, do not include the Content subdirectory here
 
-- Check IIS, Registry, and SUSDB for changes made:
+    - _or_ in the event your share is the current content location with existing data: 
+    ```Powershell
+    .\wsusutil.exe  movecontent <YOURNEWUNCPATH> <LOGFILE> -skipcopy
+    ```
+
+- [ ] Check IIS, Registry, and SUSDB for changes made:
     - IIS:
         - Navigate to ```WSUS Administration > Content```
         - Right-Click the Content vDir and select ```Manage Virtual Directory```, then ```Advanced Settings```
@@ -60,22 +65,18 @@ https://devblogs.microsoft.com/scripting/installing-wsus-on-windows-server-2012/
             - SQLServerName: This is the ServerName (and \Instance, if applicable)
             - UsingSSL: Set to 0 for false and 1 for true
     - SUSDB:
-```SQL
-USE [SUSDB];
-SELECT 
+    ```SQL
+    USE [SUSDB];
+    SELECT 
 	[LocalContentCacheLocation]
-FROM
+    FROM
 	[tbConfigurationB]
-;
-```
+    ;
+    ```
 - Increase the WsusPool Queue Length to 2000.
 
 - Increase the WsusPool Private Memory limit by four times, or set it to 0 (unlimited).
-
-
-⚠️ Note that the registry will not show the WSUSContent subfolder
-
-
+> ⚠️ Note that the registry will not show the WSUSContent subfolder
 
 ## Prepare Secondary SUP
 
