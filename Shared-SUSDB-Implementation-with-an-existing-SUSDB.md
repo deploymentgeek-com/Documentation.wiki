@@ -11,6 +11,10 @@ All of the WSUS servers (SUPs) that are to share SUSDBs should be running the fo
 
 ## Documentation
 
+[TechCommunity - How to implement a shared SUSDB for Configuration Manager Software Update Points](https://techcommunity.microsoft.com/t5/configuration-manager-archive/how-to-implement-a-shared-susdb-for-configuration-manager/ba-p/274103)
+
+[TechCommunity - How to Setup Network Load Balancing for Configuration Manager Software Update Points](https://techcommunity.microsoft.com/t5/core-infrastructure-and-security/how-to-setup-network-load-balancing-for-configuration-manager/ba-p/884816)
+
 [MSDocs - NLB/Shared SUSDB Documentation](https://learn.microsoft.com/en-us/archive/blogs/wsus/configuring-wsus-6-x-for-network-load-balancing-nlb)
 
 [MSDocs - Use a shared WSUS database for software update points](https://learn.microsoft.com/en-us/mem/configmgr/sum/plan-design/software-updates-best-practices#bkmk_shared-susdb)
