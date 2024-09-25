@@ -22,7 +22,7 @@ https://learn.microsoft.com/en-us/previous-versions/windows/it-pro/windows-serve
 MSDocs - WSUS configurations
 https://learn.microsoft.com/en-us/mem/configmgr/core/plan-design/configs/recommended-hardware?redirectedfrom=MSDN#bkmk_note2
 
-MSDocs - Installing WSUS on Windows Server 2012
+DevBlogs - Installing WSUS on Windows Server 2012
 https://devblogs.microsoft.com/scripting/installing-wsus-on-windows-server-2012/
 
 
@@ -31,10 +31,10 @@ https://devblogs.microsoft.com/scripting/installing-wsus-on-windows-server-2012/
 
 - Create WSUS Shared ContentPath
     - Give all SUP/WSUS servers Create permission on this share
-   ⚠️ Can be same location with existing data if desired
+    ```⚠️ Can be same location with existing data if desired```
 
 
-- Run WSUSUtil to change to the UNC ContentPath:
+- [ ] Run WSUSUtil to change to the UNC ContentPath:
     - Copy to new UNC path: 
 ```.\wsusutil.exe  movecontent <YOURNEWUNCPATH> <LOGFILE>```
 ⚠️ Just the UNC of the share, do not include the Content subdirectory here
