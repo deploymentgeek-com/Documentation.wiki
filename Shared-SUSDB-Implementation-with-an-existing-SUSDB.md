@@ -87,16 +87,22 @@ All of the WSUS servers (SUPs) that are to share SUSDBs should be running the fo
 - [ ] Remove SUP role from server, reboot
 - [ ] Uninstall WSUS
     - Open a PowerShell session as Administrator and uninstall WSUS completely with the following command:
-> ```Remove-WindowsFeature -Name UpdateServices,UpdateServices-DB,UpdateServices-RSAT,UpdateServices-API,UpdateServices-UI -IncludeManagementTools```
-    - Delete the registry key HKLM\SOFTWARE\Microsoft\Update Services
-    - Delete the WSUS file from %appdata%\Microsoft\MMC
-    - Delete the Folder %ProgramFiles%\Update Services along with all of its subfolders and files.
+    ```Powershell
+    Remove-WindowsFeature -Name UpdateServices,UpdateServices-DB,UpdateServices-RSAT,UpdateServices-API,UpdateServices-UI -IncludeManagementTools
+    ```
+    - Delete the registry key ```HKLM\SOFTWARE\Microsoft\Update Services```
+    - Delete the WSUS file from ```%appdata%\Microsoft\MMC```
+    - Delete the Folder ```%ProgramFiles%\Update Services``` along with all of its subfolders and files.
     - Reboot
 - [ ] Install WSUS
     - Open a PowerShell session as Administrator and uninstall WSUS completely with the following command:
-> ```Install-WindowsFeature -Name UpdateServices-Services,UpdateServices-DB -IncludeManagementTools```
-   - Run WSUS Post-Install:
-> ```.\Wsusutil.exe postinstall SQL_INSTANCE_NAME="<SQLSERVERNAME\INSTANCENAME>" CONTENT_DIR="<YOURNEWUNCPATH>"```
-   - Verify your local WSUS settings as you did with the Primary SUP
-   - Modify your WSUSPool settings as you did with the Primary SUP
+    ```Powershell
+    Install-WindowsFeature -Name UpdateServices-Services,UpdateServices-DB -IncludeManagementTools
+    ```
+    - Run WSUS Post-Install:
+    ```Powershell
+    .\Wsusutil.exe postinstall SQL_INSTANCE_NAME="<SQLSERVERNAME\INSTANCENAME>" CONTENT_DIR="<YOURNEWUNCPATH>"
+    ```
+    - Verify your local WSUS settings as you did with the Primary SUP
+    - Modify your WSUSPool settings as you did with the Primary SUP
 
