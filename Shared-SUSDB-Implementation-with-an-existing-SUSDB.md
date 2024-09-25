@@ -23,6 +23,8 @@ All of the WSUS servers (SUPs) that are to share SUSDBs should be running the fo
 
 [MSDocs - WSUS configurations](https://learn.microsoft.com/en-us/mem/configmgr/core/plan-design/configs/recommended-hardware?redirectedfrom=MSDN#bkmk_note2)
 
+[MSDocs - WSUS Best Practices](https://learn.microsoft.com/en-us/troubleshoot/mem/configmgr/update-management/windows-server-update-services-best-practices)
+
 [DevBlogs - Installing WSUS on Windows Server 2012](https://devblogs.microsoft.com/scripting/installing-wsus-on-windows-server-2012/)
 
 ## Prepare Primary SUP
